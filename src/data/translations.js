@@ -17,7 +17,7 @@ export const translations = {
     about: {
       title: "SOBRE MIM",
       p1: "Oi, eu sou Felipe, engenheiro de software backend. Meu dia a dia gira em torno do ecossistema .NET: C#, ASP.NET Core e Entity Framework. Gosto de construir sistemas bem estruturados, e por isso trabalho com Clean Architecture e DDD.",
-      p2: "Hoje estou na Timeware, desenvolvendo APIs RESTful com .NET e SQL. Meu foco é o backend, mas não me limito a ele: já mexi com React, Python (web scraping) e IBM ACE. Gosto de entender o projeto inteiro e me adaptar ao que ele precisa, em vez de ficar preso a uma única stack.",
+      p2: "",
       p3: "",
       tools: "FERRAMENTAS",
       database: "BANCO DE DADOS",
@@ -40,14 +40,14 @@ export const translations = {
         {
           role: "Desenvolvedor de Sistemas",
           company: "Timeware",
-          period: "Abril 2026 - Presente",
+          period: "Abril 2026 - Dezembro 2026",
           description: [
-            "Desenvolvimento Backend & APIs: Desenvolvo e mantenho APIs RESTful e sistemas backend robustos com C#, .NET Core e Entity Framework, garantindo alta disponibilidade e arquitetura escalável para a aplicação.",
-            "Segurança & Autenticação: Implemento mecanismos de autenticação e autorização com ASP.NET Core Identity, protegendo endpoints críticos e reforçando a segurança no acesso aos dados.",
-            "Infraestrutura em Nuvem: Integro e gerencio serviços em nuvem na Microsoft Azure, otimizando o deploy e a confiabilidade da infraestrutura do sistema.",
-            "Automação de Dados: Crio rotas automatizadas de web scraping e scripts de extração em Python, reduzindo o esforço manual e acelerando a coleta de dados estratégicos.",
-            "Integrações & Frontend: Atuo na modernização de projetos legados em IBM ACE e no desenvolvimento de interfaces dinâmicas em React, garantindo a integração fluida entre diferentes camadas da aplicação.",
-            "Metodologia Ágil: Colaboro diariamente em squad ágil via Kanban, priorizando demandas no Jira/Azure DevOps para garantir entregas contínuas e alinhadas às metas do produto."
+            "Desenvolvimento Backend & APIs: Desenvolvi e mantive APIs RESTful e sistemas backend robustos com C#, .NET Core e Entity Framework, garantindo alta disponibilidade e arquitetura escalável para a aplicação.",
+            "Segurança & Autenticação: Implementei mecanismos de autenticação e autorização com ASP.NET Core Identity, protegendo endpoints críticos e reforçando a segurança no acesso aos dados.",
+            "Infraestrutura em Nuvem: Integrei e gerenciei serviços em nuvem na Microsoft Azure, otimizando o deploy e a confiabilidade da infraestrutura do sistema.",
+            "Automação de Dados: Criei rotas automatizadas de web scraping e scripts de extração em Python, reduzindo o esforço manual e acelerando a coleta de dados estratégicos.",
+            "Integrações & Frontend: Atuei na modernização de projetos legados em IBM ACE e no desenvolvimento de interfaces dinâmicas em React, garantindo a integração fluida entre diferentes camadas da aplicação.",
+            "Metodologia Ágil: Colaborei diariamente em squad ágil via Kanban, priorizando demandas no Jira/Azure DevOps para garantir entregas contínuas e alinhadas às metas do produto."
           ],
         },
       ],
@@ -109,7 +109,7 @@ export const translations = {
     about: {
       title: "ABOUT ME",
       p1: "Hi, I’m Felipe, a backend software engineer. My day-to-day revolves around the .NET ecosystem: C#, ASP.NET Core, and Entity Framework. I like building well-structured systems, which is why I work with Clean Architecture and DDD.",
-      p2: "Right now I’m at Timeware, building RESTful APIs with .NET and SQL. My focus is the backend, but I don’t limit myself to it: I’ve also worked with React, Python (web scraping), and IBM ACE. I like understanding the whole project and adapting to what it needs, instead of being stuck with a single stack.",
+      p2: "",
       p3: "",
       tools: "TOOLS",
       database: "DATABASE",
@@ -132,14 +132,14 @@ export const translations = {
         {
           role: "System Developer",
           company: "Timeware",
-          period: "April 2026 - Present",
+          period: "April 2026 - December 2026",
           description: [
-            "Backend & API Development: I build and maintain RESTful APIs and robust backend systems with C#, .NET Core, and Entity Framework, ensuring high availability and a scalable architecture for the application.",
-            "Security & Authentication: I implement authentication and authorization with ASP.NET Core Identity, protecting critical endpoints and strengthening data access security.",
-            "Cloud Infrastructure: I integrate and manage Microsoft Azure cloud services, improving deployment and infrastructure reliability.",
-            "Data Automation: I create automated web scraping routes and extraction scripts in Python, cutting manual effort and speeding up the collection of strategic data.",
-            "Integrations & Frontend: I work on modernizing legacy projects in IBM ACE and building dynamic interfaces in React, ensuring smooth integration between the different layers of the application.",
-            "Agile Methodology: I collaborate daily in an agile squad using Kanban, prioritizing tasks in Jira/Azure DevOps to keep deliveries continuous and aligned with product goals."
+            "Backend & API Development: Built and maintained RESTful APIs and robust backend systems with C#, .NET Core, and Entity Framework, ensuring high availability and a scalable architecture for the application.",
+            "Security & Authentication: Implemented authentication and authorization with ASP.NET Core Identity, protecting critical endpoints and strengthening data access security.",
+            "Cloud Infrastructure: Integrated and managed Microsoft Azure cloud services, improving deployment and infrastructure reliability.",
+            "Data Automation: Created automated web scraping routes and extraction scripts in Python, cutting manual effort and speeding up the collection of strategic data.",
+            "Integrations & Frontend: Worked on modernizing legacy projects in IBM ACE and building dynamic interfaces in React, ensuring smooth integration between the different layers of the application.",
+            "Agile Methodology: Collaborated daily in an agile squad using Kanban, prioritizing tasks in Jira/Azure DevOps to keep deliveries continuous and aligned with product goals."
           ],
         },
       ],

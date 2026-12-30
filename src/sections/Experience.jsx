@@ -27,7 +27,8 @@ export default function Experience() {
         "AWS",
         "Lambda",
         "Python",
-        "Git"
+        "Git",
+        "IBM ACE"
       ],
     },
         {
